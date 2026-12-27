@@ -1,0 +1,10 @@
+method,mean_c_index,variance,runs
+KD,0.9141,0.00034,25
+KD (second run),0.9259,0.00015,25
+KDKA,0.9153,0.00013,25
+AFT,0.8988,0.00027,25
+SurvivalTrees,0.7221,0.00199,25
+CoxNet,0.9029,0.00010,25
+DeepSurv,0.9053,0.00030,25
+DeepHit,0.8412,0.00022,25
+MetaLearning,0.8912,0.00024,25
